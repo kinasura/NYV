@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "ru.mirea.newyearquiz.app-mergeDebugResources-39:/values-w600dp-land-v13/values-w600dp-land-v13.xml",
+            "map": [
+                {
+                    "source": "/root/.gradle/caches/8.9/transforms/9e0eb3904737af2067f99b0ce6900787/transformed/material-1.12.0/res/values-w600dp-land-v13/values-w600dp-land-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "54",
+                        "endOffsets": "105"
+                    }
+                }
+            ]
+        }
+    ]
+}

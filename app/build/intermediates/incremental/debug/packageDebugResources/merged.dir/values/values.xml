@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="chip_bg">#E8F5E9</color>
+    <color name="gold">#FFD54F</color>
+    <color name="ice_blue">#E3F2FD</color>
+    <color name="newyear_green">#1B5E20</color>
+    <color name="newyear_green_light">#2E7D32</color>
+    <color name="newyear_red">#B71C1C</color>
+    <color name="newyear_red_dark">#7F0000</color>
+    <color name="snow_white">#FFFFFF</color>
+    <color name="text_dark">#212121</color>
+    <color name="text_gray">#616161</color>
+    <string name="add_to_favorites">В избранное</string>
+    <string name="app_name">Новогодняя викторина</string>
+    <string name="app_subtitle">Выберите пак и ответьте на вопросы!</string>
+    <string name="app_title">🎄 Новогодняя викторина 🎄</string>
+    <string name="back">Назад к списку паков</string>
+    <string name="completed_label">Пройден ✅</string>
+    <string name="difficulty_label">Сложность: %1$s</string>
+    <string name="empty_offline">Нет соединения.\nПак ещё не загружен ни разу.\nНажмите, чтобы повторить 🔄</string>
+    <string name="fio_template">%1$s, %2$s</string>
+    <string name="network_error_cached">Не удалось обновить, показаны кэшированные данные</string>
+    <string name="pack_not_found">Пак не найден в кэше</string>
+    <string name="question_1">1. Как называется главный зимний праздник, которому посвящён пак «%1$s»?</string>
+    <string name="question_2">2. Пак относится к уровню «%1$s». Верно или неверно, что Новый год отмечают 31 декабря?</string>
+    <string name="question_3">3. Какой подарок из описания пака «%1$s» вы бы положили под ёлку?</string>
+    <string name="questions_header">❓ Вопросы пака:</string>
+    <string name="refresh_ok">Список паков обновлён ❄</string>
+    <style name="Theme.NewYearQuiz" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/newyear_red</item>
+        <item name="colorPrimaryDark">@color/newyear_red_dark</item>
+        <item name="colorOnPrimary">@color/snow_white</item>
+        <item name="colorSecondary">@color/newyear_green</item>
+        <item name="colorOnSecondary">@color/snow_white</item>
+        <item name="android:statusBarColor">@color/newyear_red_dark</item>
+        <item name="android:windowBackground">@color/ice_blue</item>
+    </style>
+</resources>

@@ -1,0 +1,12 @@
+/workspace/app/src/main/java/ru/mirea/newyearquiz/model/Pack.kt
+/workspace/app/src/main/java/ru/mirea/newyearquiz/data/mapper/Mappers.kt
+/workspace/app/src/main/java/ru/mirea/newyearquiz/data/remote/ProductDto.kt
+/workspace/app/src/main/java/ru/mirea/newyearquiz/data/local/PackDao.kt
+/workspace/app/src/main/java/ru/mirea/newyearquiz/data/local/PackEntity.kt
+/workspace/app/src/main/java/ru/mirea/newyearquiz/data/repository/PackRepository.kt
+/workspace/app/src/main/java/ru/mirea/newyearquiz/data/local/AppDatabase.kt
+/workspace/app/src/main/java/ru/mirea/newyearquiz/MainActivity.kt
+/workspace/app/src/main/java/ru/mirea/newyearquiz/data/remote/Network.kt
+/workspace/app/src/main/java/ru/mirea/newyearquiz/ui/PackAdapter.kt
+/workspace/app/src/main/java/ru/mirea/newyearquiz/ui/PackDetailActivity.kt
+/workspace/app/src/main/java/ru/mirea/newyearquiz/data/remote/QuizApi.kt

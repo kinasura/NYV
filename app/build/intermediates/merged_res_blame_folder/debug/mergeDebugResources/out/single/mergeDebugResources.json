@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/drawable_ic_star_outline.xml.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/drawable/ic_star_outline.xml"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/layout_item_pack.xml.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/layout/item_pack.xml"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/drawable_ic_star_filled.xml.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/drawable/ic_star_filled.xml"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/drawable_bg_snowflakes.xml.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/drawable/bg_snowflakes.xml"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/drawable_ic_tree.xml.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/drawable/ic_tree.xml"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/drawable_bg_chip.xml.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/drawable/bg_chip.xml"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/drawable_ic_gift.xml.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/drawable/ic_gift.xml"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/drawable_bg_header.xml.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/drawable/bg_header.xml"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/drawable_ic_snowflake.xml.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/drawable/ic_snowflake.xml"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/layout_activity_main.xml.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/layout/activity_main.xml"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "ru.mirea.newyearquiz.app-debug-41:/layout_activity_pack_detail.xml.flat",
+        "source": "ru.mirea.newyearquiz.app-main-43:/layout/activity_pack_detail.xml"
+    }
+]
