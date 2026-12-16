@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Адаптивная иконка запуска: фон + ёлка (API 26+) -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/newyear_red" />
+    <foreground android:drawable="@drawable/ic_tree" />
+</adaptive-icon>

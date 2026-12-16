@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Новогодняя палитра -->
+    <color name="newyear_red">#B71C1C</color>
+    <color name="newyear_red_dark">#7F0000</color>
+    <color name="newyear_green">#1B5E20</color>
+    <color name="newyear_green_light">#2E7D32</color>
+    <color name="snow_white">#FFFFFF</color>
+    <color name="ice_blue">#E3F2FD</color>
+    <color name="gold">#FFD54F</color>
+    <color name="text_dark">#212121</color>
+    <color name="text_gray">#616161</color>
+    <color name="chip_bg">#E8F5E9</color>
+</resources>

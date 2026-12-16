@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Шапка главного экрана: красный градиент + снежинки -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="@color/newyear_red"
+                android:endColor="@color/newyear_red_dark" />
+        </shape>
+    </item>
+
+    <!-- крупные снежинки по углам -->
+    <item
+        android:width="56dp"
+        android:height="56dp"
+        android:drawable="@drawable/ic_snowflake"
+        android:start="-12dp"
+        android:top="4dp" />
+    <item
+        android:width="40dp"
+        android:height="40dp"
+        android:drawable="@drawable/ic_snowflake"
+        android:end="-6dp"
+        android:top="30dp" />
+    <item
+        android:width="28dp"
+        android:height="28dp"
+        android:drawable="@drawable/ic_snowflake"
+        android:gravity="center"
+        android:left="90dp"
+        android:top="-16dp" />
+</layer-list>

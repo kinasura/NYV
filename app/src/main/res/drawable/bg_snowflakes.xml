@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Фон списка: ледяной голубой + разбросанные снежинки -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <color android:color="@color/ice_blue" />
+    </item>
+
+    <item android:width="34dp" android:height="34dp"
+        android:start="24dp" android:top="90dp">
+        <bitmap android:src="@drawable/ic_snowflake" android:gravity="start|top"
+            android:alpha="0.5" android:tint="@color/snow_white"/>
+    </item>
+
+    <item android:width="26dp" android:height="26dp"
+        android:end="36dp" android:top="180dp">
+        <bitmap android:src="@drawable/ic_snowflake" android:gravity="end|top"
+            android:alpha="0.5" android:tint="@color/snow_white"/>
+    </item>
+
+    <item android:width="40dp" android:height="40dp"
+        android:start="60dp" android:bottom="120dp">
+        <bitmap android:src="@drawable/ic_snowflake" android:gravity="start|bottom"
+            android:alpha="0.4" android:tint="@color/snow_white"/>
+    </item>
+
+    <item android:width="30dp" android:height="30dp"
+        android:end="70dp" android:bottom="60dp">
+        <bitmap android:src="@drawable/ic_snowflake" android:gravity="end|bottom"
+            android:alpha="0.4" android:tint="@color/snow_white"/>
+    </item>
+</layer-list>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Подарок — заглушка обложки пака (placeholder/error для Coil) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- крышка -->
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M20,7 L4,7 C3.45,7 3,7.45 3,8 L3,10 C3,10.55 3.45,11 4,11 L20,11 C20.55,11 21,10.55 21,10 L21,8 C21,7.45 20.55,7 20,7 Z" />
+    <!-- корпус -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M19,12 L5,12 C4.45,12 4,12.45 4,13 L4,20 C4,20.55 4.45,21 5,21 L19,21 C19.55,21 20,20.55 20,20 L20,13 C20,12.45 19.55,12 19,12 Z" />
+    <!-- вертикальная лента -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M11,7 L13,7 L13,21 L11,21 Z" />
+    <!-- бант -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M12.5,6.5 C12.5,4.6 14.2,3.5 15.6,3.5 C17.3,3.5 18,4.7 18,5.6 C18,6.6 17.1,7 16.1,7 L12.5,7 Z
+                          M11.5,6.5 C11.5,4.6 9.8,3.5 8.4,3.5 C6.7,3.5 6,4.7 6,5.6 C6,6.6 6.9,7 7.9,7 L11.5,7 Z" />
+</vector>

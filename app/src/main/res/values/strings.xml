@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Новогодняя викторина</string>
+
+    <!-- Шапка главного экрана -->
+    <string name="fio_template">%1$s, %2$s</string>
+    <string name="app_title">🎄 Новогодняя викторина 🎄</string>
+    <string name="app_subtitle">Выберите пак и ответьте на вопросы!</string>
+
+    <!-- Состояния / сообщения -->
+    <string name="network_error_cached">Не удалось обновить, показаны кэшированные данные</string>
+    <string name="refresh_ok">Список паков обновлён ❄</string>
+    <string name="empty_offline">Нет соединения.\nПак ещё не загружен ни разу.\nНажмите, чтобы повторить 🔄</string>
+    <string name="pack_not_found">Пак не найден в кэше</string>
+
+    <!-- Карточка пака -->
+    <string name="add_to_favorites">В избранное</string>
+    <string name="completed_label">Пройден ✅</string>
+
+    <!-- Экран пака -->
+    <string name="difficulty_label">Сложность: %1$s</string>
+    <string name="questions_header">❓ Вопросы пака:</string>
+    <string name="question_1">1. Как называется главный зимний праздник, которому посвящён пак «%1$s»?</string>
+    <string name="question_2">2. Пак относится к уровню «%1$s». Верно или неверно, что Новый год отмечают 31 декабря?</string>
+    <string name="question_3">3. Какой подарок из описания пака «%1$s» вы бы положили под ёлку?</string>
+    <string name="back">Назад к списку паков</string>
+</resources>
