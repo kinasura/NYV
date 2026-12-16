@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Материальная тема с новогодними акцентами -->
+    <style name="Theme.NewYearQuiz" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/newyear_red</item>
+        <item name="colorPrimaryDark">@color/newyear_red_dark</item>
+        <item name="colorOnPrimary">@color/snow_white</item>
+        <item name="colorSecondary">@color/newyear_green</item>
+        <item name="colorOnSecondary">@color/snow_white</item>
+        <item name="android:statusBarColor">@color/newyear_red_dark</item>
+        <item name="android:windowBackground">@color/ice_blue</item>
+    </style>
+</resources>
